@@ -84,8 +84,8 @@ See [PORTFOLIO.md](PORTFOLIO.md) for the full command breakdown and [SECURITY.md
 > Full source downloads include Dockerfiles, GitHub Actions CI (`fmt`, `clippy -D warnings`, `test`, `cargo audit`), automated test suites, and deployment templates. Self-hosted licenses do not include hosting unless separately purchased.
 
 ### Purchase / Custom Deployment
-- **Storefront / Checkout:** *Add your BuiltByBit / Whop / Pocketsflow link here*
-- **Custom Setup / Agency Licensing:** Open an inquiry or email *`<your-contact-email>`*
+- **Direct Licensing & Partnerships:** Email [aswathrio2012thegoat@gmail.com](mailto:aswathrio2012thegoat@gmail.com) *(individual flagship packs, bundles, setup add-ons, or revenue-share partnerships)*
+- **Custom Setup / Agency White-Label:** Email [aswathrio2012thegoat@gmail.com](mailto:aswathrio2012thegoat@gmail.com) with your server/studio needs
 
 ---
 
