@@ -1,18 +1,44 @@
 # BOT FACTORY
 
+![BOT FACTORY Pro Suite](assets/cover_01_bot_factory_suite.jpg)
+
 **20 Standalone, Security-Hardened Rust Discord Bots** built on `poise 0.7.1` / `serenity 0.12.5` (edition 2021).
 
-> **Commercial Software Showcase** — This repository contains public documentation, security architecture, feature matrix, pricing, and legal policies only. **No bot source code is hosted publicly in this repository.**
+> **Commercial Software Showcase** — This repository contains public documentation, automated verification proof screenshots, security architecture, feature matrix, pricing, and legal policies only. **No bot source code is hosted publicly in this repository.**
 
 ---
 
 ## Why Teams & Agencies Choose BOT FACTORY
 
-- **Ultra-lightweight Rust:** ~15 MB RAM per bot — run all 20 on a single low-cost VPS.
+- **Single self-contained Rust binary:** Verified `guardian` release build compiles to **16 MB stripped** (`21 MB` unstripped) — zero Node/Python runtime dependencies, designed to host multiple bots cheaply on a single low-cost VPS.
 - **Zero external database required:** Crash-safe atomic JSON persistence (`0o600` file permissions) out of the box.
 - **Least-privilege by default:** **Zero `ADMINISTRATOR` requirement**; privileged gateway intents (`GUILD_MEMBERS`) are opt-in only.
 - **Independently deployable:** Every bot is its own standalone binary and container — zero shared runtime coupling.
 - **Hardened for production:** `#![forbid(unsafe_code)]`, locked-down `allowed_mentions`, DNS-pinned SSRF protection, bounded HTTP readers, and non-root `cap_drop: ALL` containers.
+
+---
+
+## Verified Automated Proof (Real Captured Output)
+
+> All **20/20** bots passed `cargo fmt --check`, `cargo clippy --all-targets --all-features -- -D warnings`, `cargo test` (**66 tests, 0 failed**), and static security checks (**20,338 lines of Rust**). Live Discord gateway screenshots are added per deployment using your own bot token.
+
+| Full 20-Bot Verification | Security Hardening Matrix |
+|---|---|
+| ![All 20 Bots Verified](assets/proof_01_all_20_bots_verified.png) | ![Security Audit Matrix](assets/proof_02_security_audit_matrix.png) |
+
+| Flagship Automated Test Output | Portfolio Breakdown |
+|---|---|
+| ![Flagship Test Outputs](assets/proof_03_flagship_test_outputs.png) | ![Portfolio Dashboard](assets/proof_04_portfolio_dashboard.png) |
+
+### Flagship Products
+
+| `helpdesk` (Tickets & CSAT) | `watchtower` (SSRF-Safe Uptime) | `guardian` (Moderation Shield) |
+|---|---|---|
+| ![Helpdesk](assets/cover_02_helpdesk.jpg) | ![Watchtower](assets/cover_03_watchtower.jpg) | ![Guardian](assets/cover_04_guardian.jpg) |
+
+| `ticketflow` (B2B Approvals) | `welcome` (Starter Onboarding) |
+|---|---|
+| ![TicketFlow](assets/cover_05_ticketflow.jpg) | ![Welcome](assets/cover_06_welcome_starter.jpg) |
 
 ---
 
